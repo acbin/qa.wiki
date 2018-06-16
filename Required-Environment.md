@@ -1,4 +1,3 @@
-Welcome to the QA wiki!
 
 The QA application requires：
 - Redis
